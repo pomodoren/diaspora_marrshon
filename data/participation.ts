@@ -785,7 +785,46 @@
 // one wide view with passing traffic partly hiding the pavement; none reaches 100. The run finished at
 // 08:22 on 28 November, before the research file (08:27). A Dosja clip (QwwRy2yf8wM) and a News24 reel
 // were viewed for context, not counted. The source is the Report TV clip. Missing, not zero.
-// The notes for days 134 to 181 follow their research files (protest_story_notes_1_134 to _181); day
+// Day 182 arrived as one News24 stream (protesta_182, 2pdNRNCq12c, a live snapshot of 07:03:06, broadcast
+// start 10:01:38), analysed whole from 00:00:00 to 07:03:05 (to 17:04:43) at seven-second spacing on native
+// 1920x1080 frames; clock times below are the offset plus 10:01:38. The research file (19:14, a
+// same-evening pass) says the run was still counting; it finished at 19:22, after it, as on day 121. 3,678
+// frames counted and 365 retained. At the user's instruction for this day, split screens count, as whole
+// frames with both panels (day 175 counted the street panel alone), although the research file asks for
+// single views behind any numerical highlight: the 83 retained blue-framed splits of the Tirana rally (a
+// crowd view beside an interview, a second street view or the police lines; scenes 49, 51, 53, 60, 106 and
+// 108, +86 to +101 blue minus red, every other kept frame +20.3 or below) stay in. Dropped: 49 frames of
+// the ad-break slate (scenes 208 and 210, about 16:52 to 16:57, a crowd graphic read at 628 to 675 raw, the
+// run's own 674.9 peak), the three of the Vlorë flag ceremony (scene 13, about 10:04) and the 16 splits
+// that set Tirana beside Vlorë (scene 47, about 10:23 to 10:25). That leaves 297 frames (top-10 peak avg
+// 322.2, mean 170.5, median 167.2). Eight of the ten highest are splits: seven from scene 60 (about 11:53
+// to 11:54, an interview beside the elevated wide view of Skanderbeg Square, headed by 356.4 raw at
+// 01:52:32) and one from scene 108 (13:12, the police line beside the march on Dëshmorët e Kombit, 312.7);
+// the other two are that wide view full-screen (scene 59, 319.8 and 289.1). Keeping the Tirana-Vlorë
+// splits would read 322.2 / 168.9 / 161.3; dropping every split, the usual rule, 214 frames and 273.4 /
+// 158.6 / 150.2 (stored 5.29 / 3.07 / 2.91); keeping all 365, 672.1 / 234.7 / 177.0. Kept frames run
+// from about 10:23 to about 14:52; after that only the slate reaches 100. The 297 give the stored mean and
+// median. The stored peak does not: at the user's call on 29 November it is the top-10 average of the
+// day's five live streams pooled, by the same rule (frames of 100 or more, splits kept, drone shots out),
+// over 11:30 to 13:45, where the other four were analysed at the same seven-second spacing. All ten pooled
+// frames are Fax News' (SfNWLHMH7DU, 1280x720, broadcast start 10:50:33 by its release time, no on-screen
+// clock, so its times hold to about a minute): six single full-screen views from a raised camera near the
+// crowd, looking toward the National History Museum (679.7 to 701.1 raw, about 11:34 to 11:50), and four
+// red-framed splits of that view beside a ground view (695.8 to 741.5, about 11:34 to 11:49); top-10 peak
+// avg 698.9 (single views only, 682.2). One full-screen frame's density map puts at most 20 of its 701 in
+// the top and bottom fifths, which hold the museum and the ticker. By the same rule the other streams read
+// 322.2 (News24, whose best views are a far raised view of the square, partly under the big white banner,
+// where the model sees far fewer people than are there), 376.8 (Top Channel, about 11:31 to 11:49, its
+// re-aired drone flight left out; 1,667.2 with it), 463.4 (Syri TV) and 551.7 (Euronews, all splits beside
+// a studio guest); BalkanWeb's stream is News24's own feed. Every other day's figures come from a single
+// stream, so this peak is the best of five cameras. News24's 12:00 drone clip, which the research file names
+// as a candidate for a separate count, the drone clips of Top Channel and Euronews, an Ora News street clip
+// and an RTSH march clip were counted outside the index. Only the square was filmed from the air: News24's
+// clip (an oblique view of its south end, at most 693 raw), one Top Channel flight (its 5:46 clip, aired
+// again from 12:02 to 12:10 but flown before the big white banner was out, about 11:35; at most 2,525 raw
+// in one view) and Euronews' drone (the middle of the square, at most 1,426). The march was filmed from the
+// ground and in one raised view (scene 108); no feed shows it from above between 12:28 and 12:56.
+// The notes for days 134 to 182 follow their research files (protest_story_notes_1_134 to _182); day
 // 141's injury and arrest figures follow its refresh of 20 October, day 142's those of 21 October,
 // day 143's those of 22 October and day 144's those of 23 October, and the notes for days 156 and 157
 // follow their refresh of 5 November (day 157's rights statement has 15 signatories, not 13). Day
@@ -950,6 +989,39 @@
 // fine against a minor (Report TV), not dated to this gathering; the call for diaspora participation;
 // and an activist's interview (Report TV) saying the "Të Bashkuar për Shqipërinë" initiative does not
 // represent the whole gathering.
+// Day 182's note follows its research file as refreshed on Sunday 29 November (10:56), whose injury and
+// custody totals are still provisional, and, at the user's request, tells the day from the protesters'
+// side. The 114th anniversary counts from 1912 (Report TV, SYRI). "The government raises the flag in Vlorë"
+// is Report TV's live chronology. "The third November" is the protesters' name for the day in News24's and
+// Fax News' on-air captions (about 11:53 and 11:34); the English gloss (independence in 1912, liberation in
+// 1944) is the site's. The gathering in Skanderbeg Square from about 10:00 is Euronews's (10:35) and Report
+// TV's, and the diaspora convoy joining it News24's (12:30; its article now names Skanderbeg Square,
+// formerly Mother Teresa Square). "One of the biggest days since the summer" is Pulsi's own figure: 13.53
+// is 16th of the 160 days with a figure, and since 4 July only 24 October (14.77) is higher. The march
+// toward the PM's office is Euronews's (12:43). The clashes beginning there, the push back to the Ministry
+// of Finance, the return to Skanderbeg Square and the entry into the Ministry of Environment are
+// participants' accounts, not in the research file, which has the clashes return to the square and nearby
+// streets (News24 at 16:23 and 17:07, Report TV, Euronews, Koha Jonë); water cannon and tear gas are the
+// Associated Press's and Reuters's. The journalists' organisations are SafeJournalists and the Association
+// of Journalists of Albania: at least six media workers hit by rubber rounds, a tear-gas canister or water
+// cannon, and a call for an independent investigation; their cases are kept apart from the hospital count.
+// Rubber bullets are also Reuters's, Radio Evropa e Lirë's and Lapsi's, with no official account of the
+// munitions. The 47 are hospital presentations in the Health Ministry's latest bulletin (21:00 on
+// Saturday, via Report TV: 36 at the Trauma Hospital and 11 at the Mother Teresa University Hospital
+// Centre, among them 20 police entries and six media workers), not 47 distinct people: two officers moved
+// between the hospitals earlier and the bulletin does not reconcile them. Sunday press reports of 48 rest
+// on no new bulletin (one keeps the 36 and 11), and the police's 17 injured officers are a separate count.
+// The 13 arrests are the police's: 12 in Sunday morning's notice (Koha Jonë) and one more in a later one
+// (CNA, Report TV). They replace Saturday's 16 taken in (shoqëruar, Report TV), which were not arrests.
+// Left out: the Associated Press's "thousands"; the 19 others under criminal proceedings in the same notice
+// (whether the later arrest overlaps them is not established); the peaceful start and the smaller masked
+// groups that threw stones and petrol bombs and damaged ministry windows (the Associated Press, Reuters;
+// police tie the arrests to petrol-bomb attacks on officers, Report TV and CNA); damage at the Bank of
+// Albania and other public buildings (Report TV); the demands for a caretaker government and fair
+// elections (News24) and the "Albania is not for sale" banner (Reuters); the responses of President Begaj,
+// Interior Minister Demo and Berisha; a separate police operation over alleged supplies for the protest
+// (one arrest, two sought), kept apart from the 13; the small protest in Vlorë itself; a solidarity rally
+// announced for Geneva, not verified; and Sunday's 10:00 gathering, left to day 183.
 
 export type ParticipationDay = {
   day: number;
@@ -1355,6 +1427,8 @@ export const participation: ParticipationDay[] = [
     note: { sq: "E enjtja: në shi, protestuesit mblidhen para Kryeministrisë; thonë se dorëheqja e Ramës nuk negociohet dhe përsërisin thirrjen për protestën e Ditës së Pavarësisë, të shtunën më 28 nëntor. Sipas mediave vendase, policia i shtyn njerëzit nga rruga drejt trotuarit përballë, pranë zyrave të Kuvendit. Pas tubimit, protestuesit marshojnë nëpër Tiranë. Gjykata Kushtetuese pezullon, deri në vendimin përfundimtar, vetëm dispozitën që parashikon gjoba për bllokimin e rrugëve gjatë tubimeve. Një grup studentësh dhe protestuesish të tjerë shpall nismën politike \"Të Bashkuar për Shqipërinë\" dhe thotë se ka nisur mbledhjen e firmave. Pa shifër: asnjë pamje e rrugës nuk arrin pragun prej 100 vetësh që përdor indeksi.", en: "Thursday: in the rain, protesters gather outside the PM's office; they say Rama's resignation is not negotiable and renew the call for the Independence Day protest on Saturday, 28 November. According to local media, police push people off the road onto the opposite pavement, near the Parliament offices. After the gathering, protesters march through Tirana. The Constitutional Court suspends, until its final ruling, only the provision that imposes fines for blocking roads during gatherings. A group of students and other protesters announces a political initiative, \"Të Bashkuar për Shqipërinë\" (United for Albania), and says it has begun collecting signatures. No figure: no street shot reaches the 100-person threshold the index uses." } },
   { day: 181, date: "2026-11-27", saturday: false, peak: null, mean: null, median: null, source: yt("i5TBx19wnvM"),
     note: { sq: "E premtja: protestuesit mblidhen para Kryeministrisë duke kërkuar dorëheqjen e Ramës; sipas mediave vendase, policia i shtyn njerëzit nga bulevardi në trotuarin përballë. Më pas ata marshojnë nëpër Tiranë. Për të shtunën, Ditën e Pavarësisë, organizatorë të “Revolucionit të Flamingove” thërrasin qytetarët në Sheshin Skënderbej në orën 10:00, me vijim më 29 nëntor, ndërsa grupe që thonë se përfaqësojnë studentët njoftojnë orën 12:00. Këshilli i Ministrave miraton një akt normativ që lejon shtetin të dëmshpërblejë dëmet në pronë nga dhuna gjatë tubimeve dhe t'ua kërkojë shumat përgjegjësve. Pa shifër: u numërua vetëm një klip prej 18 sekondash, nën pragun prej 100 vetësh që përdor indeksi.", en: "Friday: protesters gather outside the PM's office, demanding Rama's resignation; according to local media, police push people off the boulevard onto the opposite pavement. They then march through Tirana. For Saturday, Independence Day, organisers of the “Flamingo Revolution” call people to Skanderbeg Square at 10:00, with the protest continuing on 29 November, while groups that say they represent students announce 12:00. The Council of Ministers adopts a normative act that lets the state compensate property damage caused by violence during gatherings and recover the payments from those liable. No figure: only an 18-second clip was counted, below the 100-person threshold the index uses." } },
+  { day: 182, date: "2026-11-28", saturday: true, peak: 13.53, mean: 3.3, median: 3.24, source: yt("2pdNRNCq12c"),
+    note: { sq: "E shtuna, 114-vjetori i Pavarësisë: ndërsa qeveria ngre flamurin në Vlorë, protestues nga Shqipëria dhe diaspora mblidhen në Sheshin Skënderbej për atë që e quajnë \"Nëntori i tretë\"; u bashkohet edhe një autokolonë e diasporës. Sipas vlerësimit të Pulsit, është një nga ditët më të mëdha që nga vera. Protestuesit marshojnë drejt Kryeministrisë duke kërkuar dorëheqjen e Ramës. Atje nisin përplasjet: policia i shtyn mbrapsht deri te Ministria e Financave me top uji e gaz lotsjellës. Ata kthehen në Sheshin Skënderbej dhe hyjnë në Ministrinë e Mjedisit. Organizatat e gazetarëve kërkojnë hetim të pavarur për të paktën gjashtë punonjës të medias të goditur nga plumba gome, një kapsollë gazi ose top uji. Ministria e Shëndetësisë raporton 47 raste në spitale dhe policia 13 të arrestuar.", en: "Saturday, the 114th anniversary of independence: while the government raises the flag in Vlorë, protesters from Albania and the diaspora gather in Skanderbeg Square for what they call \"the third November\", after independence in 1912 and liberation in 1944; a diaspora convoy joins them. By Pulsi's estimate, it is one of the biggest days since the summer. The protesters march toward the PM's office, demanding Rama's resignation. There the clashes begin: police push them back to the Ministry of Finance with water cannon and tear gas. The protesters return to Skanderbeg Square and enter the Ministry of Environment. Journalists' organisations call for an independent investigation into at least six media workers hit by rubber bullets, a tear-gas canister or water cannon. The Health Ministry reports 47 hospital cases; police report 13 arrests." } },
 ];
 export type ParticipationEvent = {
   day: number;
@@ -1449,6 +1523,9 @@ export const participationEvents: ParticipationEvent[] = [
   { day: 154, tier: "secondary", icon: "people", mobile: true,
     label: { sq: "Protesta e 31 tetorit", en: "The 31 October protest" },
     sub: { sq: "studentë, opozitë, përplasje", en: "students, opposition, clashes" } },
+  { day: 182, tier: "secondary", icon: "people", mobile: true,
+    label: { sq: "Dita e Pavarësisë", en: "Independence Day" },
+    sub: { sq: "28 nëntor · diaspora, përplasje", en: "28 November · diaspora, clashes" } },
 ];
 
 /** Normalization reference shown in the methodology note. */
