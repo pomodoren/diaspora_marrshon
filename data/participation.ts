@@ -840,7 +840,19 @@
 // 182 (6.24 on the index, splits kept), from a far raised view of the square. The stream starts at
 // 13:13:59, after the gathering in Skanderbeg Square (announced for 10:00, documented by 11:13), and its
 // cutoff comes over an hour before the rally ended by local reports.
-// The notes for days 134 to 183 follow their research files (protest_story_notes_1_134 to _183); day
+// Day 184 has no figure. It arrived as two News24 archives: the daytime programme "Minuta e Parë"
+// (protesta_184.1, nnTztVJSrWQ, 02:20:52, broadcast start 13:31:04), mostly studio panels with field
+// cutaways, and the evening broadcast of the march (protesta_184.2, ZSSKT5uGvdU, 02:16:10, broadcast
+// start 16:54:19). The research pass counted only selected full-width street cuts, 3:56 in all, at
+// seven-second spacing on native 1920x1080 frames: two from 184.1 (about 00:56:40 to 00:58:30 and
+// 01:20:21 to 01:20:42, 16 and 3 frames) and one from 184.2 (about 00:06:55 to 00:08:40, 16 frames),
+// leaving out studio panels, advertisements, replays, dark views and close-ups dominated by police.
+// The runs finished at 19:43, 19:55 and 19:59, before the research file (cutoff 23:31). None of the 35
+// frames reaches 100: the high is 37.99 raw (184.1, about 01:20:29) and the evening cut tops out at
+// 33.46 (about 00:07:45). The research file says this does not establish attendance below 100: unlike
+// days 182 and 183, neither archive was analysed whole. The source is the evening broadcast. Missing,
+// not zero.
+// The notes for days 134 to 184 follow their research files (protest_story_notes_1_134 to _184); day
 // 141's injury and arrest figures follow its refresh of 20 October, day 142's those of 21 October,
 // day 143's those of 22 October and day 144's those of 23 October, and the notes for days 156 and 157
 // follow their refresh of 5 November (day 157's rights statement has 15 signatories, not 13). Day
@@ -1045,6 +1057,21 @@
 // protester in intensive care with head trauma (a Trauma Hospital physician, Sunday; the cause is not
 // established); the small protest in Vlorë itself; a solidarity rally announced for Geneva, not verified;
 // and Sunday's 10:00 gathering, left to day 183.
+// The drones were added on 1 December at the user's request. The tear gas dropped from drones over the
+// square is stated plainly: the user saw it first-hand (an account given to the site), and Lapsi (30
+// November, 18:34, opened with plain curl) reports it: around 16:00, with protesters back in Skanderbeg
+// Square, drones dropped tear-gas canisters (about six a run) and resupplied from the ministries' roof
+// terraces, the first such use reported at a protest in Tirana. Protesters destroyed one that fell into
+// their hands, opposite the Municipality; a photo of its circuit board reads "SPECRYS - Crystal Grating
+// Technology" ("SN 304"), a name the report "Lethal in Disguise 2" gives for the Israeli company SPECRYS
+// Ltd, which supplied Israeli forces with a system for dropping gas canisters from drones (the canisters
+// by another Israeli company, ISPRA). Lapsi says nothing shows the drone model, how the device reached
+// the Albanian police or who authorised its use, so the note does not say Israel supplied it; the
+// company's name is Lapsi's finding, attributed to it and linked in the note. Lapsi also reports that
+// Politico Europe called Albania's the third police force, after Israel's and India's, to use the method
+// (not checked), and that Israel's ambassador in Tirana denied on 11 November (Euronews Albania) that his
+// country had any part in the protests. The research files for days 182 and 183 mention no tear-gas
+// drones, and a quick search found no other report of them.
 // Day 183's note follows its research file (cutoff 21:50 on 29 November) and, like day 182's, tells the day
 // from the protesters' side. The gathering in Skanderbeg Square is News24's (announced for 10:00, people
 // gathering by 11:13), and the march toward the PM's office its 13:12 dispatch; the two chants are its
@@ -1063,10 +1090,37 @@
 // Centre: eight protesters, two police officers, the MP and one bystander), not a final count for Sunday;
 // Euronews's earlier dispatch (15:16) and its evening recap gave 10 for the same cutoff. Left out: the
 // objects some protesters threw and Reuters's rubber bullets beyond the MP's case (Reuters, RTSH); damage
-// to roadside infrastructure (RTSH); people taken in by police, with no official count verified; Reuters's
+// to roadside infrastructure (RTSH); people taken in by police beyond the arrests below; Reuters's
 // "thousands"; Agron Shehaj's call on the Special Prosecution Office (SPAK) to investigate both days'
 // police conduct (a request, not a case); and the end of the rally after the stream's cutoff (A2 CNN,
 // Euronews).
+// Its refresh of 30 November (cutoff 23:31) adds the State Police's notice for Sunday, published on
+// Monday (Newsbomb at 09:57, Report TV): nine arrests, which the note now gives. Left out: the 17 others
+// facing criminal proceedings, the six administrative measures and one more arrest that the notice ties
+// to a separate alleged pyrotechnics incident (Report TV's headline counts ten), kept apart as day 182's
+// separate operation is. The refresh keeps 12 as Sunday's hospital figure (A2 CNN's 73 treated and 19
+// still admitted, on Monday, cover both days). Also left out: the Tirana prosecutors' registration of the
+// MP's case on 29 November, with the rest of the investigation, and three opposition parliamentary
+// groups' call for an inquiry and the Interior Minister's resignation.
+// Day 184's note follows its research file (cutoff 23:31 on 30 November). The regrouping in Skanderbeg
+// Square is News24's (by 13:38) and the departure toward the State Police headquarters, via the New
+// Bazaar, MCN's field report (about 14:00). The road blockade, the chants ("Lironi protestuesit!" with
+// "Polici e krimit!") and the pepper spray are News24's (BalkanWeb, 14:38, opened with plain curl, which
+// names the Drejtoria e Policisë së Shtetit; RTSH, also opened, gives the march's destination as the
+// Drejtoria e Përgjithshme e Policisë, by the ring road); the tear gas is A2 CNN's, MCN's and RTSH's, and
+// people taken in by police are MCN's and the evening wrap-up's, not a verified count. The release demand
+// is the chants' and the movement's Monday statement (via News24); the resignation demand continued. The
+// later route past Parliament and the Ministry of Education is VNA's and News24's (16:51, toward Rruga e
+// Durrësit). "After the weekend's clashes" refers to days 182 and 183. Left out: the damage reported (a
+// broken window at the headquarters' information office, A2 CNN; a headquarters window and damaged street
+// fixtures, Report TV; benches, traffic lights and street lamps broken along the route by some masked
+// young people, RTSH), which the research file attributes to the groups involved, not the whole march, as
+// the weekend's damage was left out of days 182 and 183; Report TV's report of an apparently uninvolved
+// person struck, with a lip injury; the caretaker-government and early-election demands (RTSH); the
+// statement's call for transparency; the crossing of a police fence and the later police pursuit (News24,
+// VNA); the close in Skanderbeg Square; and a rally for Tuesday 1 December, given as 14:00 in one
+// headline only (Shekulli), not cross-checked. No official injury or custody total for Monday was found
+// by the cutoff.
 
 export type ParticipationDay = {
   day: number;
@@ -1473,9 +1527,12 @@ export const participation: ParticipationDay[] = [
   { day: 181, date: "2026-11-27", saturday: false, peak: null, mean: null, median: null, source: yt("i5TBx19wnvM"),
     note: { sq: "E premtja: protestuesit mblidhen para Kryeministrisë duke kërkuar dorëheqjen e Ramës; sipas mediave vendase, policia i shtyn njerëzit nga bulevardi në trotuarin përballë. Më pas ata marshojnë nëpër Tiranë. Për të shtunën, Ditën e Pavarësisë, organizatorë të “Revolucionit të Flamingove” thërrasin qytetarët në Sheshin Skënderbej në orën 10:00, me vijim më 29 nëntor, ndërsa grupe që thonë se përfaqësojnë studentët njoftojnë orën 12:00. Këshilli i Ministrave miraton një akt normativ që lejon shtetin të dëmshpërblejë dëmet në pronë nga dhuna gjatë tubimeve dhe t'ua kërkojë shumat përgjegjësve. Pa shifër: u numërua vetëm një klip prej 18 sekondash, nën pragun prej 100 vetësh që përdor indeksi.", en: "Friday: protesters gather outside the PM's office, demanding Rama's resignation; according to local media, police push people off the boulevard onto the opposite pavement. They then march through Tirana. For Saturday, Independence Day, organisers of the “Flamingo Revolution” call people to Skanderbeg Square at 10:00, with the protest continuing on 29 November, while groups that say they represent students announce 12:00. The Council of Ministers adopts a normative act that lets the state compensate property damage caused by violence during gatherings and recover the payments from those liable. No figure: only an 18-second clip was counted, below the 100-person threshold the index uses." } },
   { day: 182, date: "2026-11-28", saturday: true, peak: 13.53, mean: 3.3, median: 3.24, source: yt("2pdNRNCq12c"),
-    note: { sq: "E shtuna, 114-vjetori i Pavarësisë: ndërsa qeveria ngre flamurin në Vlorë, protestues nga Shqipëria dhe diaspora mblidhen në Sheshin Skënderbej për atë që e quajnë \"Nëntori i tretë\"; u bashkohet edhe një autokolonë e diasporës. Sipas vlerësimit të Pulsit, është një nga ditët më të mëdha që nga vera. Protestuesit marshojnë drejt Kryeministrisë duke kërkuar dorëheqjen e Ramës. Atje nisin përplasjet: policia i shtyn mbrapsht deri te Ministria e Financave me top uji e gaz lotsjellës. Ata kthehen në Sheshin Skënderbej dhe hyjnë në Ministrinë e Mjedisit. Organizatat e gazetarëve kërkojnë hetim të pavarur për të paktën gjashtë punonjës të medias të goditur nga plumba gome, një kapsollë gazi ose top uji. Ministria e Shëndetësisë raporton 61 raste në spitale dhe policia 13 të arrestuar.", en: "Saturday, the 114th anniversary of independence: while the government raises the flag in Vlorë, protesters from Albania and the diaspora gather in Skanderbeg Square for what they call \"the third November\", after independence in 1912 and liberation in 1944; a diaspora convoy joins them. By Pulsi's estimate, it is one of the biggest days since the summer. The protesters march toward the PM's office, demanding Rama's resignation. There the clashes begin: police push them back to the Ministry of Finance with water cannon and tear gas. The protesters return to Skanderbeg Square and enter the Ministry of Environment. Journalists' organisations call for an independent investigation into at least six media workers hit by rubber bullets, a tear-gas canister or water cannon. The Health Ministry reports 61 hospital cases; police report 13 arrests." } },
+    note: { sq: "E shtuna, 114-vjetori i Pavarësisë: ndërsa qeveria ngre flamurin në Vlorë, protestues nga Shqipëria dhe diaspora mblidhen në Sheshin Skënderbej për atë që e quajnë \"Nëntori i tretë\"; u bashkohet edhe një autokolonë e diasporës. Sipas vlerësimit të Pulsit, është një nga ditët më të mëdha që nga vera. Protestuesit marshojnë drejt Kryeministrisë duke kërkuar dorëheqjen e Ramës. Atje nisin përplasjet: policia i shtyn mbrapsht deri te Ministria e Financave me top uji e gaz lotsjellës. Ata kthehen në Sheshin Skënderbej dhe hyjnë në Ministrinë e Mjedisit. Mbi shesh, policia hedh për herë të parë gaz lotsjellës nga dronë. Sipas një mediumi vendas, në pjesët e një droni që bie në duart e protestuesve lexohet emri i një kompanie izraelite që ka pajisur forcat izraelite me sisteme të tilla; nuk dihet si ka mbërritur pajisja te policia. Organizatat e gazetarëve kërkojnë hetim të pavarur për të paktën gjashtë punonjës të medias të goditur nga plumba gome, një kapsollë gazi ose top uji. Ministria e Shëndetësisë raporton 61 raste në spitale dhe policia 13 të arrestuar.", en: "Saturday, the 114th anniversary of independence: while the government raises the flag in Vlorë, protesters from Albania and the diaspora gather in Skanderbeg Square for what they call \"the third November\", after independence in 1912 and liberation in 1944; a diaspora convoy joins them. By Pulsi's estimate, it is one of the biggest days since the summer. The protesters march toward the PM's office, demanding Rama's resignation. There the clashes begin: police push them back to the Ministry of Finance with water cannon and tear gas. The protesters return to Skanderbeg Square and enter the Ministry of Environment. Over the square, police drop tear gas from drones for the first time. According to a local outlet, parts of a drone that falls into protesters' hands bear the name of an Israeli company that has equipped Israeli forces with such systems; how the device reached the police is not known. Journalists' organisations call for an independent investigation into at least six media workers hit by rubber bullets, a tear-gas canister or water cannon. The Health Ministry reports 61 hospital cases; police report 13 arrests." },
+    noteLink: { href: "https://lapsi.al/dronet-me-gaz-lotsjelles-si-i-kopjoi-policia-shqiptare-metodat-e-policise-izraelite-ne-gaza-i1099248", word: { sq: "një mediumi vendas", en: "a local outlet" } } },
   { day: 183, date: "2026-11-29", saturday: false, peak: 7.95, mean: 3.79, median: 2.97, source: yt("SAlEh5UnroI"),
-    note: { sq: "E diela, Dita e Çlirimit: protestuesit mblidhen sërish në Sheshin Skënderbej dhe marshojnë drejt Kryeministrisë me thirrjet \"Dorëheqje\" dhe \"Poshtë diktatura\". Sipas vlerësimit të Pulsit, kjo fundjavë sjell dy ditët më të mëdha që nga protesta e 31 tetorit. Përplasjet rinisin në Bulevardin Dëshmorët e Kombit dhe në shesh; policia përdor top uji dhe gaz lotsjellës. Një efektiv policie kthehet dhe qëllon pas shpine me plumb gome deputetin e opozitës Kliti Hoti, ndërsa të dy lëvizin në drejtime të kundërta. Një televizion vendas thotë se policia hedh ujë me presion drejt kamerës së tij gjatë transmetimit të drejtpërdrejtë. Deri në orën 15:00, Ministria e Shëndetësisë raporton 12 raste në spitale.", en: "Sunday, Liberation Day: protesters gather again in Skanderbeg Square and march toward the PM's office, chanting \"Resign\" and \"Down with the dictatorship\". By Pulsi's estimate, this weekend brings the two biggest days since the 31 October protest. Clashes resume on Bulevardi Dëshmorët e Kombit and in the square; police use water cannon and tear gas. A police officer turns and shoots opposition MP Kliti Hoti in the back with a rubber bullet as the two move in opposite directions. A local TV channel says police spray pressurised water at its camera during a live broadcast. By 15:00, the Health Ministry reports 12 hospital cases." } },
+    note: { sq: "E diela, Dita e Çlirimit: protestuesit mblidhen sërish në Sheshin Skënderbej dhe marshojnë drejt Kryeministrisë me thirrjet \"Dorëheqje\" dhe \"Poshtë diktatura\". Sipas vlerësimit të Pulsit, kjo fundjavë sjell dy ditët më të mëdha që nga protesta e 31 tetorit. Përplasjet rinisin në Bulevardin Dëshmorët e Kombit dhe në shesh; policia përdor top uji dhe gaz lotsjellës. Një efektiv policie kthehet dhe qëllon pas shpine me plumb gome deputetin e opozitës Kliti Hoti, ndërsa të dy lëvizin në drejtime të kundërta. Një televizion vendas thotë se policia hedh ujë me presion drejt kamerës së tij gjatë transmetimit të drejtpërdrejtë. Deri në orën 15:00, Ministria e Shëndetësisë raporton 12 raste në spitale. Të hënën, policia njofton nëntë të arrestuar.", en: "Sunday, Liberation Day: protesters gather again in Skanderbeg Square and march toward the PM's office, chanting \"Resign\" and \"Down with the dictatorship\". By Pulsi's estimate, this weekend brings the two biggest days since the 31 October protest. Clashes resume on Bulevardi Dëshmorët e Kombit and in the square; police use water cannon and tear gas. A police officer turns and shoots opposition MP Kliti Hoti in the back with a rubber bullet as the two move in opposite directions. A local TV channel says police spray pressurised water at its camera during a live broadcast. By 15:00, the Health Ministry reports 12 hospital cases. On Monday, police report nine arrests." } },
+  { day: 184, date: "2026-11-30", saturday: false, peak: null, mean: null, median: null, source: yt("ZSSKT5uGvdU"),
+    note: { sq: "E hëna: pas përplasjeve të fundjavës, protestuesit mblidhen sërish në Sheshin Skënderbej dhe marshojnë drejt Drejtorisë së Përgjithshme të Policisë së Shtetit, duke kërkuar lirimin e të arrestuarve dhe dorëheqjen e Ramës. Para drejtorisë ata bllokojnë rrugën dhe thërrasin \"Lironi protestuesit!\"; sipas mediave vendase, policia përdor spraj me piper e gaz lotsjellës dhe shoqëron disa persona. Më pas protestuesit marshojnë pranë Kuvendit dhe Ministrisë së Arsimit. Pa shifër: u numëruan vetëm rreth katër minuta pamjesh të përzgjedhura dhe asnjë pamje nuk arrin pragun prej 100 vetësh që përdor indeksi.", en: "Monday: after the weekend's clashes, protesters gather again in Skanderbeg Square and march toward the State Police headquarters, demanding the release of those arrested and Rama's resignation. Outside the headquarters they block the road and chant \"Release the protesters!\"; according to local media, police use pepper spray and tear gas and take several people away. The protesters then march past Parliament and the Ministry of Education. No figure: only about four minutes of selected footage was counted, and no shot reaches the 100-person threshold the index uses." } },
 ];
 export type ParticipationEvent = {
   day: number;
