@@ -1492,7 +1492,8 @@ export type ParticipationEvent = {
    * label it on the full-range chart even when it doesn't clear the prominence bar,
    * e.g. a high inside an already-high stretch. It still needs a clear slot; when
    * another label would take that slot (a phone plot holds two at most), the pinned
-   * moment wins it.
+   * moment wins it. Between two pinned moments the newer one wins: on a phone's
+   * 60-night view only one of 24 October and 28 November fits, and 28 November shows.
    */
   pin?: boolean;
 };
@@ -1570,7 +1571,7 @@ export const participationEvents: ParticipationEvent[] = [
   { day: 154, tier: "secondary", icon: "people", mobile: true,
     label: { sq: "Protesta e 31 tetorit", en: "The 31 October protest" },
     sub: { sq: "studentë, opozitë, përplasje", en: "students, opposition, clashes" } },
-  { day: 182, tier: "secondary", icon: "people", mobile: true,
+  { day: 182, tier: "primary", icon: "people", mobile: true, pin: true,
     label: { sq: "Dita e Pavarësisë", en: "Independence Day" },
     sub: { sq: "28 nëntor · diaspora, përplasje", en: "28 November · diaspora, clashes" } },
 ];

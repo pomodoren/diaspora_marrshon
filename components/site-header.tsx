@@ -28,6 +28,7 @@ export function SiteHeader({
   const t = content[locale];
   const homeHref = locale === "sq" ? "/" : "/en";
   const ariaCurrent = (page: SiteHeaderPage) => (page === current ? "page" : undefined);
+  const pledgeHref = current === "home" ? "#pledge" : `${homeHref}#pledge`;
 
   return (
     <header className="site-header">
@@ -36,6 +37,24 @@ export function SiteHeader({
         <span>Flamingo Diaspora</span>
       </Link>
       <nav aria-label="Primary navigation">
+        {/* wide screens keep the call to action in the bar; phones find it in the menu */}
+        <Link className="nav-cta nav-cta--bar" href={pledgeHref}>
+          {t.nav.pledge}
+        </Link>
+        <TrackedLink
+          className="lang-switch"
+          href={altLangHref}
+          eventName="Language Switched"
+          eventProperties={{
+            from: locale,
+            to: locale === "sq" ? "en" : "sq",
+            placement,
+          }}
+        >
+          <Languages aria-hidden="true" size={18} />
+          <span>{t.altLangLabel}</span>
+        </TrackedLink>
+        {/* last, so Tab reaches the menu's links right after its button */}
         <SiteMenu openLabel={t.nav.menuOpen} closeLabel={t.nav.menuClose}>
           <Link href={t.trackerTeaser.href} aria-current={ariaCurrent("tracker")}>
             {t.nav.tracker}
@@ -57,23 +76,10 @@ export function SiteHeader({
             <ShieldAlert aria-hidden="true" size={16} />
             {t.nav.safety}
           </Link>
-          <Link className="nav-cta" href={current === "home" ? "#pledge" : `${homeHref}#pledge`}>
+          <Link className="nav-cta" href={pledgeHref}>
             {t.nav.pledge}
           </Link>
         </SiteMenu>
-        <TrackedLink
-          className="lang-switch"
-          href={altLangHref}
-          eventName="Language Switched"
-          eventProperties={{
-            from: locale,
-            to: locale === "sq" ? "en" : "sq",
-            placement,
-          }}
-        >
-          <Languages aria-hidden="true" size={18} />
-          <span>{t.altLangLabel}</span>
-        </TrackedLink>
       </nav>
     </header>
   );

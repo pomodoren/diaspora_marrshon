@@ -114,13 +114,54 @@ textarea {
   gap: 7px;
 }
 
-/* phone menu (components/site-menu.tsx): on wide screens the button hides and the
-   panel dissolves, so its links sit inline in the nav as before */
+/* site menu (components/site-menu.tsx): the section links sit behind the menu
+   button at every width. Wide screens drop them in a panel under the button; up to
+   1100px the panel spans the bar (see the media query below). */
 .menu-toggle {
-  display: none;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
 }
+
 .site-menu {
-  display: contents;
+  position: absolute;
+  top: 100%;
+  right: clamp(18px, 4vw, 56px);
+  width: 300px;
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 18px 30px rgba(21, 21, 21, 0.08);
+}
+
+.site-menu.is-open {
+  display: flex;
+}
+
+.site-header .site-menu a {
+  min-height: 44px;
+  padding: 10px 12px;
+  font-size: 1rem;
+}
+
+/* The call to action stays in the bar on wide screens, beside the language switch,
+   so the menu leaves out its own copy; up to 1100px it lives in the menu only. */
+.site-header .site-menu .nav-cta {
+  display: none;
+  justify-content: center;
+  margin-top: 6px;
 }
 
 .hero {
@@ -1731,10 +1772,8 @@ textarea:focus {
   line-height: 1.6;
 }
 
-/* One row up to 1100px: brand, language and the menu button, with the section
-   links folded into the panel under the bar. In Albanian the full row of links
-   wrapped to two lines up to about 1070px, an iPad held sideways included.
-   components/site-menu.tsx closes the panel past the same width. */
+/* Phones and tablets, up to 1100px: a tighter bar, and the menu panel spans it
+   under the bar instead of hanging under the button. */
 @media (max-width: 1100px) {
   .brand {
     min-width: 0;
@@ -1749,47 +1788,21 @@ textarea:focus {
     min-height: 44px;
   }
 
-  .menu-toggle {
-    order: 2;
-    display: inline-grid;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    padding: 0;
-    border: 0;
-    border-radius: 8px;
-    background: transparent;
-    color: var(--ink);
-    cursor: pointer;
-  }
-
   .site-menu {
-    position: absolute;
-    top: 100%;
     left: 0;
     right: 0;
-    display: none;
-    flex-direction: column;
-    gap: 2px;
+    width: auto;
     padding: 8px 16px 16px;
-    background: var(--paper);
-    border-bottom: 1px solid var(--line);
-    box-shadow: 0 18px 30px rgba(21, 21, 21, 0.08);
+    border-width: 0 0 1px;
+    border-radius: 0;
   }
 
-  .site-menu.is-open {
-    display: flex;
-  }
-
-  .site-header .site-menu a {
-    min-height: 44px;
-    padding: 10px 12px;
-    font-size: 1rem;
+  .site-header .nav-cta--bar {
+    display: none;
   }
 
   .site-header .site-menu .nav-cta {
-    justify-content: center;
-    margin-top: 6px;
+    display: inline-flex;
   }
 }
 

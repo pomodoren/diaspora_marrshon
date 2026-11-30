@@ -1,12 +1,12 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Menu, X } from "lucide-react";
 
 /**
- * The header's section links. On wide screens they sit inline in the nav; on
- * phones they fold into a panel under the header behind a menu button, so the
- * sticky bar stays a single row.
+ * The header's section links, behind a menu button at every width so the sticky
+ * bar stays a single row. Phones get a panel across the bar, wider screens a
+ * dropdown under the button (the stylesheet decides which).
  */
 export function SiteMenu({
   openLabel,
@@ -18,28 +18,38 @@ export function SiteMenu({
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
 
-  // Escape closes the panel, and so does widening past the phone layout.
+  // Escape closes the panel, and so does a click or focus anywhere outside it.
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key !== "Escape") return;
+      // a focused link is about to vanish with the panel: hand focus back to the button
+      if (panelRef.current?.contains(document.activeElement)) toggleRef.current?.focus();
+      setOpen(false);
     };
-    const wide = window.matchMedia("(min-width: 1101px)");
-    const onWide = () => {
-      if (wide.matches) setOpen(false);
+    const onOutside = (e: Event) => {
+      const target = e.target as Node;
+      if (!panelRef.current?.contains(target) && !toggleRef.current?.contains(target)) {
+        setOpen(false);
+      }
     };
     window.addEventListener("keydown", onKey);
-    wide.addEventListener("change", onWide);
+    document.addEventListener("click", onOutside);
+    document.addEventListener("focusin", onOutside);
     return () => {
       window.removeEventListener("keydown", onKey);
-      wide.removeEventListener("change", onWide);
+      document.removeEventListener("click", onOutside);
+      document.removeEventListener("focusin", onOutside);
     };
   }, [open]);
 
   return (
     <>
       <button
+        ref={toggleRef}
         type="button"
         className="menu-toggle"
         aria-expanded={open}
@@ -51,6 +61,7 @@ export function SiteMenu({
       </button>
       {/* following a link (most jump within the page) closes the panel */}
       <div
+        ref={panelRef}
         id="site-menu"
         className={`site-menu${open ? " is-open" : ""}`}
         onClick={(e) => {

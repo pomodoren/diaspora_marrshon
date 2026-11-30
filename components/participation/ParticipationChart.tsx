@@ -276,7 +276,9 @@ function orders<T>(items: T[]): T[][] {
  * stack above it, while in September's linear view the march has to go first or the
  * 7 September label climbs over its spike and takes the only room. With so few
  * labels every order is cheap to try. The winner keeps the pinned moments, then the
- * most labels, then the weightiest ones; on a tie, the left-to-right order.
+ * most labels, then the newest pinned moment (24 October and 28 November share the
+ * top of the 60-night view and only one fits; the newer one is the story), then the
+ * weightiest ones; on a tie, the left-to-right order.
  */
 function placeChips(list: ParticipationEvent[], opts: ChipLayout): PlacedChip[] {
   const peakFirst = (a: ParticipationEvent, b: ParticipationEvent) =>
@@ -298,12 +300,13 @@ function placeChips(list: ParticipationEvent[], opts: ChipLayout): PlacedChip[] 
   const fixed = byDay.filter((ev) => ev.tier === "peak");
   const free = byDay.filter((ev) => ev.tier !== "peak");
   let best: PlacedChip[] = [];
-  let bestScore = [-1, -1, -1];
+  let bestScore = [-1, -1, -1, -1];
   for (const order of orders(free)) {
     const layout = layoutChips([...fixed, ...order], opts);
     const score = [
       pinsKept(layout),
       layout.length,
+      Math.max(0, ...layout.filter((c) => c.ev.pin).map((c) => c.ev.day)),
       layout.reduce((sum, c) => sum + opts.weight(c.ev), 0),
     ];
     const i = score.findIndex((v, k) => v !== bestScore[k]);
@@ -396,13 +399,15 @@ function layoutChips(ordered: ParticipationEvent[], opts: ChipLayout): PlacedChi
 /**
  * Sparse enough to stay legible at any window width. A phone-width plot has about
  * a third of the room, so it steps wider: every 5th day across all 151 piled the
- * labels into one unbroken row of digits.
+ * labels into one unbroken row of digits. Wide screens step wider past 120 days: a
+ * three-digit day is ~27 viewBox units in a wide fallback font (DejaVu Sans, on
+ * Linux), and every 5th day across all 183 left 25, so the labels ran together.
  */
 function xTicks(from: number, to: number, narrow: boolean): number[] {
   const span = to - from;
   const step = narrow
     ? span <= 7 ? 1 : span <= 16 ? 2 : span <= 40 ? 5 : span <= 80 ? 10 : 25
-    : span <= 10 ? 1 : span <= 24 ? 3 : 5;
+    : span <= 10 ? 1 : span <= 24 ? 3 : span <= 120 ? 5 : span <= 240 ? 10 : 25;
   const ticks = [from];
   for (let d = Math.ceil((from + 1) / step) * step; d < to; d += step) {
     // A full step clear of both ends: the end labels are wider ("Dita 1", three
@@ -885,11 +890,28 @@ export function ParticipationChart({
             (ev.tier !== "secondary" && (ev.pin || standsOut(ev))),
         )
       : events;
-  if (chipCandidates.length > chipSlots) {
+  // Across the full range on a wide screen the peak's number has a place of its own
+  // above the plot, so it doesn't use up a slot: counting it cost the 12 September
+  // march its label when 28 November joined. A narrow plot keeps two labels there: a
+  // third (24 October under 28 November, from 520px) stacked over a pointer line.
+  const slots =
+    range.key !== "all"
+      ? chipSlots
+      : narrow
+        ? 2
+        : chipSlots + Number(chipCandidates.some((ev) => ev.tier === "peak"));
+  if (chipCandidates.length > slots) {
     const keep = new Set(
       [...chipCandidates]
-        .sort((a, b) => Number(!!b.pin) - Number(!!a.pin) || rank(b) - rank(a))
-        .slice(0, chipSlots)
+        // the peak first, then pinned moments, the newer first (see placeChips)
+        .sort(
+          (a, b) =>
+            Number(b.tier === "peak") - Number(a.tier === "peak") ||
+            Number(!!b.pin) - Number(!!a.pin) ||
+            (a.pin ? b.day - a.day : 0) ||
+            rank(b) - rank(a),
+        )
+        .slice(0, slots)
         .map((ev) => ev.day),
     );
     chipCandidates = chipCandidates.filter((ev) => keep.has(ev.day));
